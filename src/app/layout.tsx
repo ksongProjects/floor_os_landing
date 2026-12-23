@@ -16,7 +16,7 @@ const grotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: `${SITE.name} — live shop floor visibility, automation and bottleneck analysis`,
+  title: `${SITE.name} — find what is holding up your floor`,
   description: SITE.description,
   openGraph: {
     type: "website",

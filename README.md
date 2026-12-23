@@ -1,9 +1,9 @@
 # Landing page
 
 Public marketing page for **FloorOS** (`FloorOS Executive`, `FloorOS Manager`, and
-`FloorOS Pro`): live shop-floor visibility, expandable suite feature lists, real product
-screenshots and cloud security architecture, with links to sign in to the platform and to
-contact us.
+`FloorOS Pro`). It answers a buyer's questions in order: what problem, why fix it, how it
+works, then real screens, features per role and security. The main button is **Book a
+walkthrough**; signing in is in the top bar.
 
 - Next.js with `output: "export"`: `next build` writes plain static files to `out/`.
 - Server components, except the screenshot tabs (`use-cases.tsx`) and the clips (`clip.tsx`). Illustrations are inline SVG

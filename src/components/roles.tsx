@@ -193,7 +193,7 @@ const SUITES: Suite[] = [
 
 export function Roles() {
   return (
-    <section className="screen" id="roles">
+    <section className="screen compact" id="roles">
       <div className="wrap">
         <div className="section-head reveal">
           <p className="eyebrow">Three suites · One live model</p>

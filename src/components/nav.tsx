@@ -2,9 +2,10 @@ import { contactFormHref, SITE } from "@/site";
 import { Brand } from "./brand";
 
 const LINKS = [
-  { href: "#roles", label: "Suites & Features" },
-  { href: "#use-cases", label: "Live Screens" },
-  { href: "#platform", label: "Cloud & Security" },
+  { href: "#how", label: "How it works" },
+  { href: "#use-cases", label: "Screens" },
+  { href: "#roles", label: "Features" },
+  { href: "#platform", label: "Security" },
 ];
 
 export function Nav() {
@@ -20,11 +21,11 @@ export function Nav() {
           ))}
         </nav>
         <div className="nav-cta">
-          <a className="btn ghost small contact-link" href={contactFormHref}>
-            Contact us
-          </a>
-          <a className="btn primary small" href={SITE.signInUrl}>
+          <a className="btn ghost small" href={SITE.signInUrl}>
             Sign in
+          </a>
+          <a className="btn primary small contact-link" href={contactFormHref}>
+            Book a walkthrough
           </a>
         </div>
       </div>

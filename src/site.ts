@@ -3,11 +3,9 @@ import { siteUrl } from "@/site-url";
 /** Links and copy shared across the landing page. Change them here, not in components. */
 export const SITE = {
   name: "FloorOS",
-  tagline:
-    "FloorOS, for all your production, automation, operation, planning, reporting and management needs.",
   description:
-    "FloorOS is the live operating system for manufacturing floors: every site, station and " +
-    "unit live, for leadership, plant managers and operators.",
+    "FloorOS shows what is stuck on your production floor, why, and who can act. Find the " +
+    "bottleneck, close the gaps between jobs, and see every site live.",
   platformUrl: "https://prod.flooros.dev",
   signInUrl: "https://prod.flooros.dev/login",
   androidAppUrl:

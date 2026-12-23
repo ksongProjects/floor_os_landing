@@ -9,7 +9,7 @@ import { CONTACT_FORM, SITE } from "@/site";
 export function Contact() {
   const ready = CONTACT_FORM.accessKey !== "";
   return (
-    <section className="screen alt contact" id="contact">
+    <section className="screen contact" id="contact">
       <div className="wrap">
         <div className="section-head">
           <p className="eyebrow">Contact us</p>
