@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next";
 import { Space_Grotesk } from "next/font/google";
 import type { ReactNode } from "react";
 import { SITE } from "@/site";
+import { THEME_SCRIPT } from "@/theme-script";
 import { siteUrl } from "@/site-url";
 import "./globals.css";
 
@@ -16,7 +17,7 @@ const grotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: `${SITE.name} — live shop floor visibility, automation and bottleneck analysis`,
+  title: `${SITE.name} — find what is holding up your floor`,
   description: SITE.description,
   openGraph: {
     type: "website",
@@ -36,7 +37,10 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={grotesk.variable}>
+    <html lang="en" className={grotesk.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body>
         {children}
         <Analytics />

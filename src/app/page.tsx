@@ -1,8 +1,10 @@
 import { Cta, Footer } from "@/components/closing";
 import { Contact } from "@/components/contact";
 import { Hero } from "@/components/hero";
+import { How } from "@/components/how";
 import { Nav } from "@/components/nav";
 import { Platform } from "@/components/platform";
+import { Problem } from "@/components/problem";
 import { Roles } from "@/components/roles";
 import { UseCases } from "@/components/use-cases";
 
@@ -15,8 +17,10 @@ export default function Home() {
       <Nav />
       <main id="main">
         <Hero />
-        <Roles />
+        <Problem />
+        <How />
         <UseCases />
+        <Roles />
         <Platform />
         <Cta />
         <Contact />

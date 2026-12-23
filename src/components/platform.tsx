@@ -100,7 +100,7 @@ function Diagram() {
 
 export function Platform() {
   return (
-    <section className="screen" id="platform">
+    <section className="screen alt compact" id="platform">
       <div className="wrap">
         <div className="platform">
           <div className="reveal">

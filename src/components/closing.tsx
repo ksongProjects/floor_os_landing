@@ -42,13 +42,13 @@ function AndroidDownloadBadge() {
 
 export function Cta() {
   return (
-    <section className="screen hero cta" id="get-started">
+    <section className="screen compact hero cta" id="get-started">
       <div className="wrap">
         <p className="eyebrow">Get started</p>
         <h2>Live on your first floor in a day.</h2>
         <p className="lead">
-          Tour a live demo plant as an executive, a manager or an operator. Then run a measured
-          30-day pilot with direct founder support.
+          Tour a live demo plant first. Then pilot one floor for 30 days, with direct founder
+          support. We agree what to measure, then compare week one with week four.
         </p>
         <div className="actions">
           <a className="btn primary" href={contactFormHref}>
@@ -80,8 +80,8 @@ export function Cta() {
               gap: 12,
               padding: "8px 12px",
               borderRadius: "var(--radius-lg)",
-              background: "rgb(255 255 255 / 0.05)",
-              border: "1px solid rgb(255 255 255 / 0.14)",
+              background: "var(--surface)",
+              border: "1px solid var(--border)",
             }}
           >
             <a
@@ -108,9 +108,10 @@ export function Footer() {
       <div className="wrap">
         <Brand />
         <nav aria-label="Footer">
-          <a href="#roles">Suites &amp; Features</a>
-          <a href="#use-cases">Live Screens</a>
-          <a href="#platform">Cloud &amp; Security</a>
+          <a href="#how">How it works</a>
+          <a href="#use-cases">Screens</a>
+          <a href="#roles">Features</a>
+          <a href="#platform">Security</a>
           <a href={SITE.platformUrl}>Sign in</a>
           <a href={contactFormHref}>Contact</a>
         </nav>
