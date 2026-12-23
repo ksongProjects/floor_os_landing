@@ -80,8 +80,8 @@ export function Cta() {
               gap: 12,
               padding: "8px 12px",
               borderRadius: "var(--radius-lg)",
-              background: "rgb(255 255 255 / 0.05)",
-              border: "1px solid rgb(255 255 255 / 0.14)",
+              background: "var(--surface)",
+              border: "1px solid var(--border)",
             }}
           >
             <a

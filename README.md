@@ -6,9 +6,11 @@ works, then real screens, features per role and security. The main button is **B
 walkthrough**; signing in is in the top bar.
 
 - Next.js with `output: "export"`: `next build` writes plain static files to `out/`.
-- Server components, except the screenshot tabs (`use-cases.tsx`) and the clips (`clip.tsx`). Illustrations are inline SVG
+- Server components, except the screenshot tabs (`use-cases.tsx`), the clips (`clip.tsx`) and the
+  light/dark button (`theme-toggle.tsx`). Illustrations are inline SVG
   drawn at build time; scroll reveals are CSS only and switch off with reduced motion.
-- Light and dark themes follow the visitor's system setting.
+- Light and dark themes follow the visitor's system setting, until they press the button in the
+  top bar. The choice is kept in their browser (`src/theme-script.ts`).
 
 ## Edit
 

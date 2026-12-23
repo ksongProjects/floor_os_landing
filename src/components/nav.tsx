@@ -1,5 +1,6 @@
 import { contactFormHref, SITE } from "@/site";
 import { Brand } from "./brand";
+import { ThemeToggle } from "./theme-toggle";
 
 const LINKS = [
   { href: "#how", label: "How it works" },
@@ -21,6 +22,7 @@ export function Nav() {
           ))}
         </nav>
         <div className="nav-cta">
+          <ThemeToggle />
           <a className="btn ghost small" href={SITE.signInUrl}>
             Sign in
           </a>
