@@ -1327,13 +1327,6 @@ svg {
   position: relative;
 }
 
-.map-pane {
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 12px;
-}
-
 .waveform {
   display: inline-flex;
   align-items: center;
