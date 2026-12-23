@@ -71,8 +71,8 @@ const SUITES: Suite[] = [
     sub: "Plan the work, watch it move, and act before it is late.",
     major: [
       {
-        title: "Live floor map and Board",
-        detail: "Every unit by state, and the finished ones still holding floor space.",
+        title: "Floor status and Board",
+        detail: "What is stuck, why, who can act, and how many units it holds up.",
       },
       {
         title: "Workflows",
@@ -91,12 +91,12 @@ const SUITES: Suite[] = [
       {
         category: "Live floor",
         items: [
-          "Flat live map with unit and station cards on hover",
+          "Floor status: one row per problem, the most blocking first",
           "Held floor space: which finished units have not moved, for how long, and why",
-          "Status strip that counts and filters units by state",
+          "Zones with their room, what is worked in them and what waits outside",
           "Present mode for a wall screen",
           "Board with pace bars, delayed stations first",
-          "Floor builder with printable station and zone QR codes",
+          "Zones and stations set up in two lists, with printable QR codes",
         ],
       },
       {
@@ -182,7 +182,7 @@ const SUITES: Suite[] = [
         items: [
           "Clock in and out, My shifts, My training",
           "Inbox with push notifications, and a bell on Home",
-          "For managers: floors at a glance, live units on the map, Who is here",
+          "For managers: floors at a glance, what is stuck now, Who is here",
           "Company totals, departments, sites and people for leadership",
           "Sign in with a password, Google, Microsoft or your company SSO",
         ],

@@ -71,7 +71,7 @@ function Diagram() {
       role="img"
       aria-label="FloorOS Executive, Manager and Pro connected over encrypted TLS and WebSockets to the FloorOS Cloud Server and PostgreSQL"
     >
-      <Box x={10} y={10} w={195} title="Executive &amp; Manager" sub="Web · Command center · Live map" />
+      <Box x={10} y={10} w={195} title="Executive &amp; Manager" sub="Web · Command center · Status" />
       <Box x={235} y={10} w={195} title="FloorOS Pro" sub="Android · QR · Voice · Offline" />
       <Wire d="M107 74 V112 H190 V148" />
       <Wire d="M332 74 V112 H250 V148" />

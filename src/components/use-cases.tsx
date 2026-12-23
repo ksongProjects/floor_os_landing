@@ -63,8 +63,18 @@ const SHOWCASES: ShowcaseBlock[] = [
         badgeTone: "warn",
         src: "/screenshots/planning-queue.png",
         clip: "planning-release",
-        alt: "FloorOS Planning Queue with a rush order marked Won't make it, released to the Skid build line, with each step on its stage and floor",
+        alt: "FloorOS Planning Queue with late orders marked Won't make it, and an order released to the Skid build line, with each step on its stage and floor",
         hint: "Every order not started yet, with its late risk. One click puts it on its line.",
+      },
+      {
+        id: "order-detail",
+        label: "Order",
+        crumb: "Planner · Planning · Orders · CO 111852",
+        badge: "Supplier late",
+        badgeTone: "warn",
+        src: "/screenshots/order-detail.png",
+        alt: "FloorOS order for five skids in two line items: supplier material received, kitted or late, and one unit in rework while another is in test",
+        hint: "Several line items in one order: supplier material, kitting, and where each unit is now.",
       },
       {
         id: "line-flow",
@@ -91,28 +101,18 @@ const SHOWCASES: ShowcaseBlock[] = [
   },
   {
     tag: "3 · Live floor",
-    title: "See which units move and which wait",
+    title: "See what is stuck, why, and who can act",
     tabs: [
       {
-        id: "map-live",
-        label: "Live floor map",
-        crumb: "Manager · Fab Hall A · Map",
-        badge: "Units by state",
-        badgeTone: "live",
-        src: "/screenshots/map-live.png",
-        clip: "map-live",
-        alt: "FloorOS live floor map from the top with unit tokens coloured by state, a status strip with counts and Needs attention, and a unit hover card",
-        hint: "Every unit by state. Point at one to see who is on it and why it waits.",
-      },
-      {
-        id: "map-held",
-        label: "Held floor space",
-        crumb: "Manager · Fab Hall A · Map",
-        badge: "Done, not moved",
+        id: "floor-status",
+        label: "Floor status",
+        crumb: "Manager · Fab Hall A · Status",
+        badge: "What is stuck, and why",
         badgeTone: "warn",
-        src: "/screenshots/map-held.png",
-        alt: "FloorOS live floor map with finished units in violet: Receiving holds 2 for 40 minutes, and QC is full with 2 held for 34 minutes, marked late",
-        hint: "Violet units are finished but still take up room. See where, and for how long.",
+        src: "/screenshots/status.png",
+        clip: "status",
+        alt: "FloorOS Status page for Fab Hall A: a blocked bay, units waiting for supplier material, units with nobody on them and 34 units waiting for a zone, each with the reason, the next step, the wait and how many units it holds up",
+        hint: "One row per problem: where, why, how long, who can act, and how many units it holds up.",
       },
       {
         id: "board",
@@ -124,6 +124,16 @@ const SHOWCASES: ShowcaseBlock[] = [
         clip: "board",
         alt: "FloorOS live station Board: who is on each station, with a pace bar, and the stations waiting for someone",
         hint: "One card per station: who, which task, and a pace bar. Trouble sorts to the top.",
+      },
+      {
+        id: "board-big",
+        label: "A big floor",
+        crumb: "Manager · Mississauga Plant · Skid Line 1 · Board",
+        badge: "82 stations",
+        badgeTone: "live",
+        src: "/screenshots/board-big.png",
+        alt: "FloorOS Board of Skid Line 1 with 82 stations: who works where, the task and unit with a pace bar, paused stations first, and the next orders in the queue",
+        hint: "82 stations on one floor. Filter by department, team or role to see only yours.",
       },
       {
         id: "ai-suggestions",
@@ -142,6 +152,17 @@ const SHOWCASES: ShowcaseBlock[] = [
     tag: "4 · Automate",
     title: "Workflows close the gaps between jobs",
     tabs: [
+      {
+        id: "automate-branches",
+        label: "Branching workflow",
+        crumb: "Manager · Automate · Late task → right help",
+        badge: "13 steps",
+        badgeTone: "live",
+        src: "/screenshots/automate-branches.png",
+        clip: "automate-branches",
+        alt: "FloorOS workflow with 13 steps: when a task runs late it checks the station and the shift, then assigns a free person, escalates, sends a job or flags the shift report",
+        hint: "One late task, six possible outcomes: by station, by shift and by who is free.",
+      },
       {
         id: "automate",
         label: "Workflows",
@@ -410,8 +431,8 @@ export function UseCases() {
                     </figure>
                     <figure>
                       <img
-                        src="/screenshots/phone-map.png"
-                        alt="FloorOS Pro on Android: a manager's floor with stations active, people, pieces today and the live map"
+                        src="/screenshots/phone-status.png"
+                        alt="FloorOS Pro on Android: a manager's floor with what is stuck now, why, and who can act"
                         width={720}
                         height={1616}
                         loading="lazy"
