@@ -143,7 +143,7 @@ const SHOWCASES: ShowcaseBlock[] = [
         badgeTone: "ok",
         src: "/screenshots/ai-suggestions.png",
         clip: "ai-suggestions",
-        alt: "FloorOS Board with AI Suggestions for Fab Hall A: open a station, flag delays for a meeting, stage a waiting unit, each with what it is based on",
+        alt: "FloorOS Board with AI Suggestions for Fab Hall A: open an idle weld station, send help to a delayed one, move a waiting unit, each with what it is based on",
         hint: "AI reads the live floor every hour, or when asked, and suggests what to do now.",
       },
     ],
