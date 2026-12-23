@@ -49,7 +49,7 @@ const SUITES: Suite[] = [
           "Your own charts, or ask for one in plain words",
           "Bottleneck report with checked causes and suggested fixes",
           "Before / after tracking for each improvement",
-          "Shift reports 15 minutes after shift end",
+          "Shift reports about 15 minutes after shift end",
           "Meeting sheets and CSV export of every report",
         ],
       },
@@ -68,23 +68,23 @@ const SUITES: Suite[] = [
   {
     tag: "Managers, Planners & Leads",
     title: "Manager",
-    sub: "The live floor: every unit and station, workflows, orders and reports.",
+    sub: "Plan the work, watch it move, and act before it is late.",
     major: [
       {
         title: "Live floor map and Board",
-        detail: "Every unit by state: being worked, ready, waiting, moving or blocked.",
+        detail: "Every unit by state, and the finished ones still holding floor space.",
       },
       {
         title: "Workflows",
         detail: "When something happens, send a job to a team or its next free person.",
       },
       {
-        title: "Orders, lines and inventory",
-        detail: "Orders to units to tasks, line stages, and short parts from your ERP.",
+        title: "Planning, lines and inventory",
+        detail: "Late risk before work starts, line stages, and short parts from your ERP.",
       },
       {
-        title: "Knowledge and Ask AI",
-        detail: "Approve SOP changes from voice notes. Ask and get answers with sources.",
+        title: "Ask AI that prepares the next step",
+        detail: "Ask about any plant, order or shift. It drafts the job or move; you approve it.",
       },
     ],
     groups: [
@@ -92,6 +92,7 @@ const SUITES: Suite[] = [
         category: "Live floor",
         items: [
           "Flat live map with unit and station cards on hover",
+          "Held floor space: which finished units have not moved, for how long, and why",
           "Status strip that counts and filters units by state",
           "Present mode for a wall screen",
           "Board with pace bars, delayed stations first",
@@ -101,7 +102,10 @@ const SUITES: Suite[] = [
       {
         category: "Orders, lines and supply",
         items: [
+          "Planning queue with readiness, start dates and late risk",
+          "Release an order to a floor or a line",
           "Orders, line items, units and step-by-step tasks",
+          "Tests that pass or fail, with rework only after a fail",
           "Order import from CSV with a preview before saving",
           "Line view per floor, with Supply as the first stage",
           "Inventory mirror by CSV or API: short parts flag the units they hold up",
@@ -109,13 +113,21 @@ const SUITES: Suite[] = [
         ],
       },
       {
-        category: "Automate, people and knowledge",
+        category: "Ask AI and knowledge",
+        items: [
+          "Answers across plants, orders, people, stock and reports, with sources",
+          "Prepares jobs, messages and moves as cards you approve or dismiss",
+          "Remembers standing facts about your company once you approve them",
+          "Knowledge base with a safety-first review queue",
+          "AI suggestions for the floor that a person accepts or dismisses",
+        ],
+      },
+      {
+        category: "Automate and people",
         items: [
           "Workflow builder with dry-run, run history and a kill switch",
           "Who is here by department and team, shifts, training sign-off with expiry",
           "Inbox: send jobs and notices to a person, team, role or floor",
-          "Knowledge base with a safety-first review queue",
-          "Advisor suggestions a person accepts or dismisses",
         ],
       },
     ],
@@ -126,8 +138,8 @@ const SUITES: Suite[] = [
     sub: "The Android app for the floor: scan, work and speak, even offline. Ask when connected.",
     major: [
       {
-        title: "One scan to start",
-        detail: "Scan a station or zone QR to start a task or close a move job.",
+        title: "Scan or tap to start",
+        detail: "Scan a station or zone QR, or press a button, to start a task or finish a move.",
       },
       {
         title: "Hold-to-talk voice notes",
@@ -148,9 +160,12 @@ const SUITES: Suite[] = [
         items: [
           "QR scanner for stations, machines and zones",
           "Timer with pace against expected time",
-          "Piece counter, pause, resume and end work",
+          "Piece counter with undo, pause, resume and end work",
+          "Passed or Failed on a test step, with what failed",
+          "Report a problem on the step you are on",
           "Job steps with drawings and photo capture",
           "Move-job queue for material handlers",
+          "No phone? My work in the web app does the same with buttons",
         ],
       },
       {

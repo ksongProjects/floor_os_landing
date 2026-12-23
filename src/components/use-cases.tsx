@@ -31,7 +31,7 @@ const SHOWCASES: ShowcaseBlock[] = [
       {
         id: "command-center",
         label: "Command center",
-        crumb: "Executive · Command center · Ironbridge Fabrication",
+        crumb: "Executive · Command center · Sites map",
         badge: "● Live",
         badgeTone: "live",
         src: "/screenshots/command-center.png",
@@ -42,7 +42,7 @@ const SHOWCASES: ShowcaseBlock[] = [
       {
         id: "company-live",
         label: "Company view",
-        crumb: "Executive · Company · 5 sites",
+        crumb: "Executive · Command center · Company",
         badge: "Updates every 2 s",
         badgeTone: "ok",
         src: "/screenshots/company-live.png",
@@ -77,6 +77,16 @@ const SHOWCASES: ShowcaseBlock[] = [
         alt: "FloorOS Line tab for Fab Hall A: the Skid build line from supply through Receive, Fit, weld & wire, Staging and QC, with units per stage by state",
         hint: "Follow the order from receiving to shipping, with the bottleneck stage marked.",
       },
+      {
+        id: "line-view",
+        label: "Line view",
+        crumb: "Command center · Company · Lines",
+        badge: "Supply → ship",
+        badgeTone: "default",
+        src: "/screenshots/line-view.png",
+        alt: "FloorOS line view of the Packaged skids line from Supply through Receive, Fabrication, Assembly and Test, with units per stage by state and per floor, and each site below",
+        hint: "One line from supply to shipping: units per stage, by state and by floor.",
+      },
     ],
   },
   {
@@ -95,14 +105,14 @@ const SHOWCASES: ShowcaseBlock[] = [
         hint: "Every unit by state. Point at one to see who is on it and why it waits.",
       },
       {
-        id: "line-view",
-        label: "Line view",
-        crumb: "Company · Lines · Packaged skids",
-        badge: "Supply → ship",
-        badgeTone: "default",
-        src: "/screenshots/line-view.png",
-        alt: "FloorOS line view of the Packaged skids line from Supply through Receive, Fabrication, Assembly and Test, with units per stage by state and per floor, and each site below",
-        hint: "One line from supply to shipping: units per stage, by state and by floor.",
+        id: "map-held",
+        label: "Held floor space",
+        crumb: "Manager · Fab Hall A · Map",
+        badge: "Done, not moved",
+        badgeTone: "warn",
+        src: "/screenshots/map-held.png",
+        alt: "FloorOS live floor map with finished units in violet: Receiving holds 2 for 40 minutes, and QC is full with 2 held for 34 minutes, marked late",
+        hint: "Violet units are finished but still take up room. See where, and for how long.",
       },
       {
         id: "board",
@@ -146,12 +156,12 @@ const SHOWCASES: ShowcaseBlock[] = [
       {
         id: "shift-report",
         label: "Shift reports",
-        crumb: "Reports · Shift report",
+        crumb: "Reports · Operations · Shifts",
         badge: "Written for you",
         badgeTone: "default",
         src: "/screenshots/shift-report.png",
         alt: "FloorOS shift report with pieces, worked hours, reported problems and who worked where",
-        hint: "Ready 15 minutes after each shift: pieces, hours, problems and who worked where.",
+        hint: "Ready about 15 minutes after each shift: pieces, hours, problems and who worked where.",
       },
     ],
   },
@@ -190,7 +200,7 @@ const SHOWCASES: ShowcaseBlock[] = [
       {
         id: "bottlenecks-ai",
         label: "Causes and fixes",
-        crumb: "Reports · Bottlenecks · Fab Hall A",
+        crumb: "Reports · Operations · Bottlenecks",
         badge: "Figures checked",
         badgeTone: "ok",
         src: "/screenshots/bottlenecks-ai.png",
@@ -201,7 +211,7 @@ const SHOWCASES: ShowcaseBlock[] = [
       {
         id: "bottlenecks-improvements",
         label: "Improvements",
-        crumb: "Reports · Bottlenecks · Improvements",
+        crumb: "Reports · Operations · Bottlenecks",
         badge: "Before vs. after",
         badgeTone: "default",
         src: "/screenshots/bottlenecks-improvements.png",
@@ -212,7 +222,7 @@ const SHOWCASES: ShowcaseBlock[] = [
   },
   {
     tag: "7 · Knowledge & Ask AI",
-    title: "Spoken know-how becomes approved SOPs",
+    title: "Answers with sources, and know-how that stays",
     tabs: [
       {
         id: "ask-ai",
@@ -222,12 +232,12 @@ const SHOWCASES: ShowcaseBlock[] = [
         badgeTone: "ok",
         src: "/screenshots/ask-floor.png",
         alt: "FloorOS Ask AI on the Fab Hall A Board, answering what needs attention on the floor right now: a cracked fixture clamp, paused work and open jobs",
-        hint: "Answers from your approved articles, voice notes and the live floor, with the sources linked.",
+        hint: "Answers from the live floor, orders, reports and approved articles, with sources. It can prepare a job for you to approve.",
       },
       {
         id: "knowledge-review",
         label: "Review queue",
-        crumb: "Knowledge · Review",
+        crumb: "Knowledge · To review",
         badge: "Safety first",
         badgeTone: "warn",
         src: "/screenshots/knowledge-review.png",
@@ -237,7 +247,7 @@ const SHOWCASES: ShowcaseBlock[] = [
       {
         id: "voice-note",
         label: "Voice note",
-        crumb: "Notes · Voice note · Weld 1A",
+        crumb: "Knowledge · Notes · Weld 1A",
         badge: "Gloves-on capture",
         badgeTone: "live",
         src: "/screenshots/voice-note-summary.png",
@@ -265,7 +275,7 @@ const SHOWCASES: ShowcaseBlock[] = [
       {
         id: "invite-employee",
         label: "Invite by email",
-        crumb: "Admin · People · Employees · Add employee",
+        crumb: "People · Employees · Add employee",
         badge: "No self sign-up",
         badgeTone: "default",
         src: "/screenshots/invite-employee.png",
@@ -370,7 +380,7 @@ export function UseCases() {
               <h3>Scan, work and speak, even offline</h3>
               <p className="case-summary">
                 The phone app for operators. Scans, work and voice notes sync when back in range.
-                Ask AI needs a connection.
+                Ask AI needs a connection. No phone? My work in the web app does the same.
               </p>
             </div>
             <div className="app-window">
@@ -415,9 +425,9 @@ export function UseCases() {
                   <div className="ui-card">
                     <div className="ui-row">
                       <div>
-                        <div className="ui-title">1 · Scan to start</div>
+                        <div className="ui-title">1 · Scan or tap to start</div>
                         <div className="ui-muted">
-                          Scan a station or zone QR to start a task or close a move job
+                          Scan a station or zone QR, or press a button, to start a task or finish a move
                         </div>
                       </div>
                       <span className="chip">QR Scan</span>
