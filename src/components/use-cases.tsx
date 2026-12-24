@@ -144,7 +144,8 @@ const SHOWCASES: ShowcaseBlock[] = [
         badge: "Permission-scoped",
         badgeTone: "ok",
         src: "/screenshots/ask-floor-close.png",
-        alt: "FloorOS Ask AI answering what needs attention on Fab Hall A right now: a cracked weld fixture clamp, who is working and the open jobs",
+        clip: "ask-floor",
+        alt: "FloorOS Ask AI answering what is holding up Fab Hall A right now: units stuck waiting for room, a delayed fit-up task and 11 open jobs, with links to its sources",
         hint: "Answers from the live floor, orders, reports and approved articles, with sources. It can prepare a job for you to approve.",
       },
       {
